@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+html,body{
+margin:0;
+padding:0;
+height:100%;
+overflow:hidden;
+background:black;
+}
+
+#webview{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+iframe{
+border:none;
+position:absolute;
+left:-256px;              /* move um pouco para centralizar */
+width:137%;               /* estica um pouco */
+height:100%;
+
+/* corta a esquerda */
+clip-path: inset(0px 0px 0px 250px);
+}
+</style>
+
+</head>
+<body>
+
+<div id="webview">
+<iframe src="https://stat-retailers-mas-vote.trycloudflare.com/files"></iframe>
+</div>
+
+</body>
+</html>
